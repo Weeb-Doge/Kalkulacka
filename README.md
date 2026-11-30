@@ -10,6 +10,8 @@
 * Sčítání dvou čísel (`+`)
 * Odčítání dvou čísel (`-`)
 * Násobení (`*`) a dělení (`/`) s ošetřením dělení nulou
+* Možnost opakovat výpočty v cyklu bez restartu programu
+* Ochrana proti zadání textu místo čísla
 ---
 
 ## 🚀 Spuštění
