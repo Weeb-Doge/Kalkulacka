@@ -9,7 +9,7 @@
 ## ✨ Funkce
 * Sčítání dvou čísel (`+`)
 * Odčítání dvou čísel (`-`)
-
+* Násobení (`*`) a dělení (`/`) s ošetřením dělení nulou
 ---
 
 ## 🚀 Spuštění
